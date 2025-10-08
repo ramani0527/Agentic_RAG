@@ -7,4 +7,7 @@ bert-score==0.3.13
 pytest==8.3.3
 openai==1.44.0
 httpx<0.28
-beautifulsoup4
+FIASST==1.0.10
+beautifulsoup4==4.12.
+unstructured==0.7.1
+pydantic==2.8.0
